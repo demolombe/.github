@@ -3,8 +3,9 @@
   <img src="https://raw.githubusercontent.com/demolombe/.github/main/profile/demolombe-logo.svg" alt="Demolombe" width="320">
 </picture>
 
-Un assistant juridique pour les avocats, en construction. Il cite le texte, signale ce qui manque et
-prépare les questions. Il ne conclut jamais : c'est un outil pour l'avocat, pas une consultation.
+Un assistant juridique pour les avocats, en construction. Pour un texte de loi écrit en code et les faits d'un
+dossier, il calcule la réponse : oui, non, ou « le texte ne décide pas », avec les articles dont elle dépend. Il
+signale ce qui manque et prépare les questions. Il ne donne pas d'avis juridique : c'est l'avocat qui conclut.
 
 ## Ce qui est ouvert
 
