@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="t">
+  <title id="t">Demolombe</title>
+  <g>
+    <rect x="26.00" y="17.00" width="25.83" height="6" fill="#B3261E"/>
+    <rect x="26.00" y="27.00" width="40.23" height="6" fill="#141413"/>
+    <rect x="26.00" y="37.00" width="46.21" height="6" fill="#141413"/>
+    <rect x="26.00" y="47.00" width="48.00" height="6" fill="#141413"/>
+    <rect x="26.00" y="57.00" width="46.21" height="6" fill="#141413"/>
+    <rect x="26.00" y="67.00" width="40.23" height="6" fill="#141413"/>
+    <rect x="26.00" y="77.00" width="25.83" height="6" fill="#141413"/>
+  </g>
+</svg>
