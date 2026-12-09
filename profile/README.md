@@ -29,7 +29,8 @@ L'oracle repose sur Catala, un langage né à l'Inria. Ce qui manque à un outil
 
 ## Les licences
 
-Trois licences, fichier par fichier : Apache-2.0 pour le code publié avant le changement, AGPL-3.0-or-later pour le
-code écrit depuis, CC BY 4.0 pour les textes. L'en-tête de chaque fichier dit la sienne.
+Le code publié avant le 17 nov. 2026 est sous Apache-2.0. Le code ajouté depuis est sous AGPL-3.0-or-later : qui
+l'offre modifié comme service en ligne doit publier ses modifications. Les textes sont sous CC BY 4.0.
+Le README de chaque dépôt dit ce qui s'y applique.
 
 Demolombe porte le nom d'un juriste du XIXe siècle qui lisait le Code au plus près de son texte.
