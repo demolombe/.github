@@ -3,15 +3,17 @@
   <img src="https://raw.githubusercontent.com/demolombe/.github/main/profile/demolombe-logo.svg" alt="Demolombe" width="320">
 </picture>
 
-Un assistant pour les avocats, en construction. Pour un texte de loi transcrit en programme et les faits d'un
-dossier, il calcule la réponse : oui, non, ou « le texte ne décide pas », avec les articles dont elle dépend. Il
-signale ce qui manque et prépare les questions. Il ne remplace pas la consultation de l'avocat : l'analyse et le
-conseil restent les siens.
+Un assistant pour les métiers du droit, à code ouvert, en construction. Pour un texte de loi transcrit en programme
+et les faits d'un dossier, il calcule la réponse : oui, non, ou « le texte ne décide pas », avec les articles dont
+elle dépend. Il signale ce qui manque et prépare les questions.
+
+Il est écrit d'abord pour les professionnels du droit. Toute personne peut lire son code, l'installer et le
+contrôler. Il ne remplace pas la consultation d'un avocat : l'analyse et le conseil restent les siens.
 
 ## Ce qui est ouvert
 
 Les textes sont transcrits en programmes, et un programme vérifie chaque réponse. Le code source est public, pour
-qu'un avocat puisse le lire et le contrôler.
+que chacun puisse le lire et le contrôler.
 
 | Dépôt | Ce qu'il tient |
 |---|---|
